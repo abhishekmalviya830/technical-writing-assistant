@@ -1,0 +1,36 @@
+{
+  "rules": [
+    {
+      "id": "passive_voice",
+      "name": "Avoid Passive Voice",
+      "description": "Use active voice instead of passive voice",
+      "pattern": "\\b(was|were|is|are|been|being)\\s+\\w+ed\\b",
+      "severity": "warning",
+      "suggestion": "Consider rewriting in active voice"
+    },
+    {
+      "id": "contractions",
+      "name": "Avoid Contractions",
+      "description": "Use full forms instead of contractions in technical writing",
+      "pattern": "\\b\\w+'(t|re|ll|ve|d)\\b",
+      "severity": "error",
+      "suggestion": "Use full forms (e.g., 'do not' instead of 'don't')"
+    },
+    {
+      "id": "sentence_length",
+      "name": "Long Sentences",
+      "description": "Keep sentences under 25 words for clarity",
+      "max_words": 25,
+      "severity": "warning",
+      "suggestion": "Consider breaking into shorter sentences"
+    },
+    {
+      "id": "first_person",
+      "name": "Avoid First Person",
+      "description": "Avoid using first person pronouns in technical documentation",
+      "pattern": "\\b(I|we|us|our|my|mine)\\b",
+      "severity": "warning",
+      "suggestion": "Use third person or imperative mood"
+    }
+  ]
+}

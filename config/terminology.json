@@ -1,0 +1,30 @@
+{
+  "preferred_terms": {
+    "API": ["interface", "endpoint", "service interface"],
+    "database": ["DB", "data base"],
+    "JavaScript": ["JS", "Javascript", "java script"],
+    "user interface": ["UI", "gui", "GUI"],
+    "command line": ["CLI", "command-line", "commandline"],
+    "configuration": ["config", "setup"],
+    "documentation": ["docs", "documentation"],
+    "repository": ["repo"],
+    "application": ["app"],
+    "framework": ["library"],
+    "authentication": ["auth"],
+    "authorization": ["authz"],
+    "implementation": ["impl"],
+    "specification": ["spec"],
+    "parameter": ["param"],
+    "variable": ["var"],
+    "function": ["method", "procedure"],
+    "server": ["backend"],
+    "client": ["frontend"]
+  },
+  "definitions": {
+    "API": "Application Programming Interface - a set of protocols and tools for building software applications",
+    "database": "A structured collection of data stored electronically",
+    "JavaScript": "A programming language commonly used for web development",
+    "user interface": "The space where interactions between humans and machines occur",
+    "command line": "A text-based interface for interacting with a computer's operating system"
+  }
+}
